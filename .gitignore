@@ -1,0 +1,46 @@
+# Build output and local copies
+build/
+backup-*/
+preview/
+*.zip
+*.log
+
+# System and editor junk
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+xcuserdata/
+.build/
+DerivedData/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.keychain-db
+
+# AI-tool settings
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.codex/
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.gemini/
+GEMINI.md
+.aider*
+.continue/
+.perplexity/
+.mcp.json
+.github/copilot-instructions.md
